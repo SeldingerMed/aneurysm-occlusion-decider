@@ -1,0 +1,20 @@
+[project]
+name = "aneurysm-occlusion-decider"
+version = "0.1.0"
+description = "A decision model of angiographic occlusion after endovascular treatment of intracranial aneurysms"
+license = "Apache-2.0"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=2.0", "scipy>=1.13", "openpyxl>=3.1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+decider = ["scikit-learn>=1.5"]
+infer = ["torch>=2.6", "transformers>=5.17", "safetensors>=0.5", "huggingface-hub>=1.0", "peft>=0.19", "pillow"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["outcomes*"]

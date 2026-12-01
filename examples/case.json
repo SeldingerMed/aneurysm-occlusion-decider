@@ -1,0 +1,6 @@
+{
+ "aneurysm": {"size_mm": 7.2, "neck_mm": 3.5, "location": "basilar apex", "circulation": "posterior",
+              "bifurcation": true, "ruptured": false, "age": 61, "sex": "female"},
+ "procedures": ["coil", "WEB", "FD"],
+ "months": 12
+}
