@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "concepts": [
+    {
+      "name": "immediate",
+      "definition": "The timepoint of an occlusion result read on the end-of-procedure or post-operative angiogram; an immediate row carries no months."
+    },
+    {
+      "name": "followup",
+      "definition": "The timepoint of an occlusion result read on any angiographic or MRA check after the procedure; only followup rows carry months."
+    },
+    {
+      "name": "complete occlusion",
+      "definition": "Raymond-Roy class 1 or its equivalent on another scale (O'Kelly-Marotta D, WEB Occlusion Scale A, total occlusion); the stricter of the model's two end points."
+    },
+    {
+      "name": "adequate occlusion",
+      "definition": "Complete occlusion or a neck remnant: Raymond-Roy 1 or 2, O'Kelly-Marotta C3 or D, WEB Occlusion Scale A or B; the looser of the model's two end points."
+    },
+    {
+      "name": "modality",
+      "definition": "The treatment code a row or a question is about: coil, BAC, SAC, coiling_unspecified, FD, FD_coil, WEB, intrasaccular_other, clip or endovascular_mixed."
+    },
+    {
+      "name": "data root",
+      "definition": "The one directory, named by OUTCOMES_DATA_ROOT, under which the pipeline reads and writes every corpus, extraction, dataset, model-job and benchmark artifact."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "aneurysm-occlusion-decider-devtools",
+  "private": true,
+  "description": "Dev tooling only (Coherence agent guardrails). Not part of the Python package.",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "devDependencies": {
+    "@posthog/coherence": "^1.18.0"
+  }
+}
