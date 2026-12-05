@@ -10,7 +10,7 @@ dependencies = ["numpy>=2.0", "scipy>=1.13", "openpyxl>=3.1"]
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 decider = ["scikit-learn>=1.5"]
-infer = ["torch>=2.6", "transformers>=5.17", "safetensors>=0.5", "huggingface-hub>=1.0", "peft>=0.19", "pillow"]
+infer = ["torch>=2.6", "torchvision>=0.21", "transformers>=5.17", "safetensors>=0.5", "huggingface-hub>=1.0", "peft>=0.19", "pillow"]
 
 [build-system]
 requires = ["setuptools>=69"]
