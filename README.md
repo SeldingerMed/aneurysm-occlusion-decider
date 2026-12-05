@@ -15,7 +15,7 @@ tables, pivotal-trial results from FDA Summaries of Safety and Effectiveness Dat
 |---|---|
 | Model weights | [seldingermed/aneurysm-occlusion-decider](https://huggingface.co/seldingermed/aneurysm-occlusion-decider) |
 | Training evidence | [seldingermed/aneurysm-occlusion-evidence](https://huggingface.co/datasets/seldingermed/aneurysm-occlusion-evidence) |
-| Paper | Son C. *A Single Decision Model Predicts Angiographic Occlusion Across Coiling, Intrasaccular Embolization, and Flow Diversion of Intracranial Aneurysms.* medRxiv (forthcoming). |
+| Paper | Son C. *A Single Decision Model Predicts Angiographic Occlusion Across Coiling, Intrasaccular Embolization, and Flow Diversion of Intracranial Aneurysms.* Research Square preprint, 2026. [doi:10.21203/rs.3.rs-11962054/v1](https://doi.org/10.21203/rs.3.rs-11962054/v1) |
 
 ## Results
 
