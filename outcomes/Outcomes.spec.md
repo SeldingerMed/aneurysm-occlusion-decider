@@ -24,7 +24,7 @@ Turns published occlusion results into verified cohort rows and a fitted baselin
   checklist: keyed-ordering dismissed: rows are checked one at a time with no ordering between them
   checklist: acknowledgment-barrier dismissed: nothing acknowledges a row; a rejected row goes to the rejection log
   checklist: retry-classification dismissed: the check never calls out, so it has no failure to classify
-- data root only through subdir: No module but storage resolves the data root by calling data_root; every other module gets its folder from subdir.
+- data root only through subdir: No module but storage calls data_root; every other module that asks storage for a folder gets it from subdir. This check reads calls to data_root only: outcomes/fda_tables.py reads OUTCOMES_DATA_ROOT from the environment itself and is not held by it (defect df-917e9f2f).
   protects: data_root in outcomes/storage.py
   chokepoint: subdir in outcomes/storage.py
   because: a path built around subdir skips the writability and free-space checks and can land artifacts outside the one directory the pipeline is allowed to fill
