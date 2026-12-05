@@ -1,0 +1,10 @@
+{
+  "name": "aneurysm-occlusion-decider",
+  "language": "python",
+  "ignore": ["node_modules", "package.json", "package-lock.json"],
+  "test": "if [ -x .venv/bin/python ]; then PY=.venv/bin/python; else PY=python; fi; $PY -m pytest -q -k {filter}",
+  "testJson": "if [ -x .venv/bin/python ]; then PY=.venv/bin/python; else PY=python; fi; $PY -m pytest -q -k {filter} --junitxml={out}",
+  "testFilterForm": "pytest",
+  "lexiconSources": { "paths": ["README.md", "docs"] },
+  "telemetry": false
+}
